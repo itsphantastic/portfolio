@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Four footers, one task list · Alison Chan</title>
+<meta name="description" content="How Alison Chan tested a doubled footer against three alternatives with 32 business buyers.">
+<meta property="og:title" content="Four footers, one task list · Alison Chan">
+<meta property="og:description" content="How Alison Chan tested a doubled footer against three alternatives with 32 business buyers.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#FAF7F2">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&amp;family=Open+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<style>/* If css/site.css is missing, at least hide the transition layers */ .curtain,.page-cover{display:none} img{max-width:100%;height:auto}</style>
+<link rel="stylesheet" href="../css/site.css">
+<script>
+/* Runs before the page paints, so transitions never flash. */
+(function (h) {
+  try {
+    var c = window.sessionStorage.getItem('ac-cover');
+    if (c && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      h.classList.add('has-cover');
+      h.style.setProperty('--cover', c);
+    }
+  } catch (e) {}
+})(document.documentElement);
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="page-cover" aria-hidden="true"><div class="cover-face"><svg width="160" height="160" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="#10222B"/><circle cx="42" cy="50" r="10" fill="none" stroke="#3CC0C4" stroke-width="7"/><path d="M52 40 V60" stroke="#3CC0C4" stroke-width="7" stroke-linecap="round"/><path d="M84.4 42.3 A10 10 0 1 0 84.4 57.7" fill="none" stroke="#3CC0C4" stroke-width="7" stroke-linecap="round" transform="rotate(90 78 50)"/><path d="M36 78 Q60 100 84 78" fill="none" stroke="#3CC0C4" stroke-width="7" stroke-linecap="round"/></svg></div></div>
+<!-- The curve transition. Hidden until the script shows it. -->
+<div class="curtain">
+  <div class="curtain-panel" aria-hidden="true">
+    <svg class="edge" viewBox="0 0 140 100" preserveAspectRatio="none"><path d="M14 0 H126 C138 25 114 75 126 100 H14 C26 75 2 25 14 0 Z" fill="#0B6E72"/></svg>
+  </div>
+  <div class="curtain-panel second" aria-hidden="true">
+    <svg class="edge" viewBox="0 0 140 100" preserveAspectRatio="none"><path d="M14 0 H126 C138 25 114 75 126 100 H14 C26 75 2 25 14 0 Z" fill="#3CC0C4"/></svg>
+    <div class="curtain-face"><svg width="160" height="160" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="#10222B"/><circle cx="42" cy="50" r="10" fill="none" stroke="#3CC0C4" stroke-width="7"/><path d="M52 40 V60" stroke="#3CC0C4" stroke-width="7" stroke-linecap="round"/><path d="M84.4 42.3 A10 10 0 1 0 84.4 57.7" fill="none" stroke="#3CC0C4" stroke-width="7" stroke-linecap="round" transform="rotate(90 78 50)"/><path d="M36 78 Q60 100 84 78" fill="none" stroke="#3CC0C4" stroke-width="7" stroke-linecap="round"/></svg></div>
+  </div>
+</div>
+
+<!-- Chapter bar: slides down once you're into the story -->
+<div class="chapter-bar" aria-hidden="true">
+  <div class="chapter-bar-row">
+    <a class="brand" href="../index.html" data-home="" tabindex="-1" aria-label="Alison Chan, home"><svg width="30" height="30" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="#3CC0C4"/><circle cx="42" cy="50" r="10" fill="none" stroke="#10222B" stroke-width="7"/><path d="M52 40 V60" stroke="#10222B" stroke-width="7" stroke-linecap="round"/><path class="ac-c" d="M84.4 42.3 A10 10 0 1 0 84.4 57.7" fill="none" stroke="#10222B" stroke-width="7" stroke-linecap="round"/><path d="M36 78 Q60 100 84 78" fill="none" stroke="#10222B" stroke-width="7" stroke-linecap="round"/></svg></a>
+    <span class="chapter-bar-title">Four footers, one task list</span>
+    <nav aria-label="Chapters">
+      <div class="chapter-bar-chips">
+          <a href="#problem" tabindex="-1" aria-current="true">The problem</a>
+          <a href="#design" tabindex="-1">Test design</a>
+          <a href="#findings" tabindex="-1">Try the footers</a>
+          <a href="#decision" tabindex="-1">The decision</a>
+          <a href="#reflection" tabindex="-1">Reflection</a>
+      </div>
+    </nav>
+  </div>
+  <div class="progress"><div></div></div>
+</div>
+
+<header class="site-header case-header">
+  <nav class="site-nav" aria-label="Main">
+    <a class="brand" href="../index.html" data-home="" aria-label="Alison Chan, home"><svg width="38" height="38" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="#3CC0C4"/><circle cx="42" cy="50" r="10" fill="none" stroke="#10222B" stroke-width="7"/><path d="M52 40 V60" stroke="#10222B" stroke-width="7" stroke-linecap="round"/><path class="ac-c" d="M84.4 42.3 A10 10 0 1 0 84.4 57.7" fill="none" stroke="#10222B" stroke-width="7" stroke-linecap="round"/><path d="M36 78 Q60 100 84 78" fill="none" stroke="#10222B" stroke-width="7" stroke-linecap="round"/></svg><span class="brand-name">Alison Chan</span></a>
+    <div class="nav-links">
+      <a href="../index.html#work" data-home="work">Work</a>
+      <a href="../index.html#about" data-home="about">About</a>
+      <a class="nav-resume" href="../index.html#resume" data-home="resume">Résumé</a>
+      <a class="nav-cta" href="../index.html#contact" data-home="contact">Say hello</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="case-hero wrap">
+    <a class="back-link" href="../index.html#work" data-home="work">← All work</a>
+    <div class="kicker">Northbeam · Research</div>
+    <h1>Four footers, one task list</h1>
+    <p class="case-lede">Our SEO partner wanted to double the size of Northbeam's footer. I was worried people wouldn't be able to find things anymore, so I tested four versions with 32 business buyers before we decided anything.</p>
+    <dl class="snapshot">
+      <div><dt>Role</dt><dd>Lead designer and researcher</dd></div>
+      <div><dt>Method</dt><dd>Unmoderated think-aloud</dd></div>
+      <div><dt>Participants</dt><dd>32 business buyers</dd></div>
+      <div><dt>Outcome</dt><dd>Doubled footer didn't ship</dd></div>
+    </dl>
+  </section>
+
+  <div class="case-body">
+    <nav class="side-nav" aria-label="In this story">
+      <div class="side-nav-label">In this story</div>
+        <a href="#problem" aria-current="true">The problem</a>
+        <a href="#design">Test design</a>
+        <a href="#findings">Try the footers</a>
+        <a href="#decision">The decision</a>
+        <a href="#reflection">Reflection</a>
+    </nav>
+
+    <article class="case-article">
+      <section id="problem">
+        <h2>The problem</h2>
+        <p>People usually scroll down to the footer when they can't find something anywhere else. If it's cluttered, that's often where they give up.</p>
+        <p>The SEO team wanted more visibility in search, so more people could find our solutions on Google and other search tools. That made sense, and more footer links is one way to help. Their plan added three new pillars and 18 links, about double what we had. I wasn't sure our regular visitors would still find what they came for.</p>
+        <p>It also wasn't only our call. The footer is shared with the US site, so a change that big needed both countries to agree. I had a gut feeling and the SEO team had a goal, but neither of us had data. Testing was the easiest way to settle it.</p>
+      </section>
+
+      <section id="design">
+        <h2>Test design</h2>
+        <p>I designed two smaller alternatives and tested all four footers the same way: six tasks, eight business buyers per footer, thinking out loud as they went. Three tasks asked them to find something new, and three checked they could still find the things they already use.</p>
+      </section>
+
+      <section id="findings">
+        <h2>Try the footers</h2>
+        <p class="note">Pick a variant to see what it added and how it scored.</p>
+        <div class="demo">
+          <div class="pill-row" role="group" aria-label="Footer variant" data-switch="footer">
+              <button type="button" class="pill" data-value="current" data-bar="0%" aria-pressed="false">Current</button>
+              <button type="button" class="pill" data-value="seo" data-bar="75%" aria-pressed="false">SEO proposal</button>
+              <button type="button" class="pill" data-value="pillar" data-bar="100%" aria-pressed="true">Added pillar</button>
+              <button type="button" class="pill" data-value="top" data-bar="65%" aria-pressed="false">Top level</button>
+          </div>
+          <div class="footer-demo">
+            <div class="footer-score">
+              <div class="fade-stack" aria-live="polite" data-switch-panel="footer">
+                  <div data-when="current"><div class="score-big">Baseline</div><div class="score-label">The footer as it is today</div></div>
+                  <div data-when="seo"><div class="score-big">75%</div><div class="score-label">Task success</div></div>
+                  <div data-when="pillar" class="is-active"><div class="score-big">100%</div><div class="score-label">Task success</div></div>
+                  <div data-when="top"><div class="score-big">65%</div><div class="score-label">Task success</div></div>
+              </div>
+              <div class="score-bar" aria-hidden="true"><div data-score-bar style="width:100%"></div></div>
+              <div class="fade-stack" data-switch-panel="footer">
+                  <p class="score-desc" data-when="current">The footer people already know. Everything else was measured against it.</p>
+                  <p class="score-desc" data-when="seo">A full-width band of 18 new links. People said it felt cluttered and the text was too small to scan. A lot of them gave up looking.</p>
+                  <p class="score-desc is-active" data-when="pillar">One new column with three links under each heading. Everyone found everything they were asked to find.</p>
+                  <p class="score-desc" data-when="top">Three simple hub links. My tasks asked for specific pages it doesn’t list, so it scored lower than it should have.</p>
+              </div>
+            </div>
+            <!-- A simplified drawing of the footer; the dashed amber parts are what each variant added. -->
+            <div class="mock-footer" data-switch-target="footer" data-v="pillar" aria-hidden="true">
+              <div class="mf-seo"><div class="mf-new"><div class="mf-col"><div class="mf-head"></div><div class="mf-line"></div><div class="mf-line"></div><div class="mf-line"></div><div class="mf-line"></div><div class="mf-line"></div><div class="mf-line"></div></div><div class="mf-col"><div class="mf-head"></div><div class="mf-line"></div><div class="mf-line"></div><div class="mf-line"></div><div class="mf-line"></div></div><div class="mf-col"><div class="mf-head"></div><div class="mf-line"></div><div class="mf-line"></div><div class="mf-line"></div><div class="mf-line"></div><div class="mf-line"></div></div></div></div>
+              <div class="mf-thick" style="height:8px;width:34%"></div>
+              <div class="mf-row">
+                <div class="mf-col" style="gap:6px"><div class="mf-thick"></div><div class="mf-thick"></div><div class="mf-thick"></div>
+                  <div class="mf-top"><div class="mf-new"><div></div><div></div><div></div></div></div>
+                </div>
+                <div class="mf-pillar"><div class="mf-new mf-col"><div class="mf-head"></div><div class="mf-line"></div><div class="mf-line"></div><div class="mf-line"></div><div class="mf-head" style="margin-top:4px"></div><div class="mf-line"></div><div class="mf-line"></div></div></div>
+                <div><div class="mf-col"><div class="mf-head"></div><div class="mf-line"></div><div class="mf-line"></div><div class="mf-line"></div><div class="mf-line"></div></div></div>
+                <div><div class="mf-col"><div class="mf-head"></div><div class="mf-line"></div><div class="mf-line"></div><div class="mf-line"></div></div></div>
+              </div>
+              <div class="mf-rule"></div>
+              <div class="mf-line" style="width:40%;height:6px"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="decision">
+        <h2>The decision</h2>
+        <p>The added pillar did best, but it changes a footer the US team shares, so it isn't ours to ship alone.</p>
+        <p>We're piloting the smallest version first, the one Canada can launch on its own. If it helps, I'll have real numbers to bring to the US team.</p>
+      </section>
+
+      <section id="reflection">
+        <h2>Reflection</h2>
+        <p>Testing their proposal alongside my ideas meant it never turned into my design versus theirs. Their goal is still part of the answer.</p>
+        <p>I also realized my tasks weren't fair to the top-level version. I asked people to find things it was never meant to list. Next time I'd write tasks that fit each design.</p>
+      </section>
+
+      <a class="next-case" data-next data-bg="#8E1240" href="girls-trip.html">
+        <span><small>Next case study</small><strong>Where are we going, girls?</strong></span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <h2>Let's talk.</h2>
+    <p>Hiring for a senior or lead UX role? I'd love to hear about it.</p>
+    <div class="footer-links">
+      <a class="primary" href="../index.html#contact" data-home="contact">Get in touch</a>
+      <a href="../index.html#work" data-home="work">More work</a>
+    </div>
+    <div class="footer-base">
+      <span>I designed and built this site myself. Northbeam is a made-up brand, so I can show client work without sharing anything confidential.</span>
+    </div>
+  </div>
+</footer>
+<script src="../js/site.js"></script>
+</body>
+</html>
